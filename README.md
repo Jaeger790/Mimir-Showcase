@@ -23,7 +23,7 @@ In a controlled check, **12 of 12** combinations of wording, context size and we
 | Component | Role |
 | --- | --- |
 | Rust desktop · Linux and Windows | Holds the conversation, applies project permissions and records file changes and command results. |
-| Dell mini PC · 32 GB RAM | Runs a quantized **Qwen3.6-35B-A3B** locally on the CPU. The model can answer directly, request tools or ask for advice. |
+| Mini PC · 32 GB RAM | Runs a quantized **Qwen3.6-35B-A3B** locally on the CPU. The model can answer directly, request tools or ask for advice. |
 | Optional GPU workstation | Can review an implementation or suggest a test. The desktop retains control of file changes and commands. |
 
 The same tools support interactive chat and longer objectives. Each objective has its own permissions and work history. The working folder sets the starting location for commands. Programs run with the desktop user’s permissions and can reach the network or other files.
