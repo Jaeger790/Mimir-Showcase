@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 390" width="1140" height="390" role="img" aria-labelledby="title desc">
+  <title id="title">Mimir’s local architecture</title>
+  <desc id="desc">A Rust desktop controls local tools. Qwen runs on a dedicated mini PC. A separate GPU workstation can offer advice on demand.</desc>
+  <defs>
+    <radialGradient id="bg" cx=".49" cy=".3" r=".75">
+      <stop stop-color="#123637"/><stop offset="1" stop-color="#0a1821"/>
+    </radialGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#135654"/><stop offset="1" stop-color="#102532"/>
+    </linearGradient>
+    <linearGradient id="lid" x2=".85" y2=".85">
+      <stop stop-color="#529786"/><stop offset="1" stop-color="#255554"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".85" fill="#97ddd3" opacity=".23"/>
+    </pattern>
+    <pattern id="vent" x="0" y="0" width="5" height="7" patternUnits="userSpaceOnUse">
+      <path d="M2 0v7" stroke="#4d8e8c" stroke-width="1.6"/>
+    </pattern>
+  </defs>
+  <rect width="1140" height="390" rx="22" fill="url(#bg)"/>
+  <rect x="14" y="14" width="1112" height="254" rx="16" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5">
+      <g stroke="#87e6cd">
+        <path d="M182 194v22l-27 12h90l-27-12v-22" fill="#1c4046"/>
+        <rect x="81" y="62" width="238" height="142" rx="12" fill="#173c41"/>
+        <rect x="90" y="71" width="220" height="115" rx="6" fill="url(#glass)" stroke="#589b91" stroke-width="1.5"/>
+        <path d="M116 101h68M116 116h117M150 163h78" stroke-width="5" stroke="#77b3ad"/>
+        <path d="M116 137h32M157 137h34M200 137h28" stroke-width="5"/>
+        <path d="m116 162 5 5 10-11" stroke-width="4" fill="none"/>
+        <circle cx="200" cy="195" r="2" fill="#87e6cd"/>
+      </g>
+      <g stroke="#82efd2">
+        <path d="M455 130 521 81H685L619 130Z" fill="url(#lid)"/>
+        <path d="M619 130 685 81V166L619 215Z" fill="#163436"/>
+        <path d="M455 130H619V215H455Z" fill="#143539"/>
+        <path d="M466 146H607V174H466Z" fill="url(#vent)" stroke="none"/>
+        <path d="M469 194h14M495 194h14" stroke-width="5"/>
+        <circle cx="593" cy="194" r="5" fill="#82efd2"/>
+        <path d="m637 136 32-24m-32 37 32-24m-32 37 32-24m-32 37 32-24" stroke="#4b9688"/>
+        <path d="m540 104 17-13 17 13 17-13 9 7-17 13-17-13-17 13Z" fill="#b7f6e2" stroke="none"/>
+      </g>
+      <g stroke="#efc890">
+        <path d="M861 78 924 40H1020L957 78Z" fill="#594936"/>
+        <path d="m957 78 63-38v160l-63 38Z" fill="#302f31"/>
+        <path d="M861 78H957V238H861Z" fill="#2a2d30"/>
+        <path d="M876 96h32M876 106h18" stroke="#cfaa7c" stroke-width="3"/>
+        <circle cx="936" cy="99" r="3.5" fill="#efc890"/>
+        <g fill="none" stroke="#d8b07d">
+          <circle cx="909" cy="145" r="22"/><circle cx="909" cy="200" r="22"/>
+          <circle cx="909" cy="145" r="12" stroke="#866d51"/><circle cx="909" cy="200" r="12" stroke="#866d51"/>
+          <path d="M970 134v68l37-23v-68zM979 143v40m9-46v40m9-46v40" stroke="#947753"/>
+        </g>
+      </g>
+      <g fill="none">
+        <path d="M337 144h102m-10-7 10 7-10 7M347 137l-10 7 10 7" stroke="#82efd2"/>
+        <path d="M710 144h132" stroke="#e9c48c" stroke-dasharray="5 9"/>
+        <path d="m720 137-10 7 10 7m112-14 10 7-10 7" stroke="#e9c48c"/>
+      </g>
+    </g>
+    <g font-weight="bold" letter-spacing="2.8" font-size="15">
+      <text x="200" y="279" fill="#8ce0c9">LOCAL TOOLS</text>
+      <text x="570" y="279" fill="#8ce0c9">PRIMARY MODEL</text>
+      <text x="940" y="279" fill="#efc890">ON DEMAND</text>
+    </g>
+    <g font-weight="bold" font-size="29" fill="#f6fbfa">
+      <text x="200" y="317">Rust desktop</text>
+      <text x="570" y="317">Qwen on CPU</text>
+      <text x="940" y="317">GPU workstation</text>
+    </g>
+    <g font-size="20" fill="#bdd2d5">
+      <text x="200" y="349">Files, commands and results</text>
+      <text x="570" y="349">32 GB mini PC</text>
+      <text x="940" y="349">Optional second opinion</text>
+    </g>
+  </g>
+</svg>
